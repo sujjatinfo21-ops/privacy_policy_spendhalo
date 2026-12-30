@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SpendHalo: Bill &amp; Sub Tracker</title>
+  <style>
+    :root {
+      --emerald: #026F39;
+      --mint-bg: #F6F9F7;
+      --card-bg: #FFFFFF;
+      --text: #111827;
+      --muted: #4B5563;
+      --border: #D1DBD4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --emerald: #34D399;
+        --mint-bg: #0F1613;
+        --card-bg: #18221D;
+        --text: #F1F5F3;
+        --muted: #9CA3AF;
+        --border: #2F4238;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--mint-bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    h1 {
+      color: var(--emerald);
+      font-size: 1.6rem;
+      margin-top: 0;
+    }
+    h2 {
+      color: var(--emerald);
+      font-size: 1.15rem;
+      margin-top: 22px;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 18px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: var(--emerald);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <strong>App:</strong> SpendHalo: Bill &amp; Sub Tracker<br />
+      <strong>Developer:</strong> BaseNut<br />
+      <strong>Effective Date:</strong> December 29, 2026
+    </div>
+
+    <p>
+      BaseNut built <strong>SpendHalo: Bill &amp; Sub Tracker</strong> as a personal finance utility
+      designed to help you track subscriptions, recurring bills, free trials, expenses, and budgets.
+      Your privacy is central to how SpendHalo works.
+    </p>
+
+    <h2>1. Financial Data Stored Locally on Your Device</h2>
+    <p>
+      All financial records you enter into SpendHalo—including subscriptions, bills, free trials,
+      expenses, payment history, and budgets—are stored <strong>locally on your device</strong> using
+      an on-device Room database and Android DataStore preferences.
+    </p>
+    <ul>
+      <li>SpendHalo does <strong>not</strong> require account registration or login.</li>
+      <li>SpendHalo does <strong>not</strong> upload your personal financial records to BaseNut servers.</li>
+      <li>SpendHalo never requests or stores bank login credentials, UPI PINs, card CVVs, or passwords.</li>
+      <li>Core tracking and local notifications work offline without an internet connection.</li>
+    </ul>
+
+    <h2>2. Advertising &amp; Consent (Google AdMob &amp; UMP)</h2>
+    <p>
+      SpendHalo displays advertisements using <strong>Google AdMob</strong> (including Banner,
+      Interstitial, Rewarded, and App Open ad formats) and uses Google's
+      <strong>User Messaging Platform (UMP) SDK</strong> to manage user consent where required by law
+      (such as in the EEA/UK).
+    </p>
+    <p>
+      When ads are requested, Google Mobile Ads SDK may collect and process certain device and usage
+      signals, such as:
+    </p>
+    <ul>
+      <li>Device Advertising ID and app set IDs</li>
+      <li>Approximate location (derived from IP address)</li>
+      <li>App interactions, ad performance, and crash/diagnostic data</li>
+    </ul>
+    <p>
+      You can learn more about how Google uses information from apps that use its services at
+      <a href="https://policies.google.com/technologies/partner-sites">Google's Privacy &amp; Terms</a>.
+      Where applicable, you can update your ad consent preferences anytime under
+      <strong>Settings &rarr; Ad Consent &amp; Privacy Options</strong>.
+    </p>
+
+    <h2>3. Notifications &amp; Permissions</h2>
+    <p>
+      SpendHalo requests only permissions needed for its core utility:
+    </p>
+    <ul>
+      <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Optional; used solely to deliver local reminders for upcoming renewals, bills, free trials, and budget thresholds.</li>
+      <li><strong>Boot &amp; Time Changes (RECEIVE_BOOT_COMPLETED):</strong> Used to reschedule your local reminders after a device restart.</li>
+      <li><strong>Exact Alarms (SCHEDULE_EXACT_ALARM):</strong> Optional; if not granted, SpendHalo falls back to reliable inexact reminders.</li>
+      <li><strong>Network Access (INTERNET / ACCESS_NETWORK_STATE):</strong> Used by Google AdMob and UMP consent.</li>
+    </ul>
+
+    <h2>4. Backups, Exports &amp; Data Deletion</h2>
+    <p>
+      You can export your data as a JSON backup or CSV file at any time. Exported files are shared
+      only to the destination you explicitly choose. You can permanently delete all local financial
+      data at any time via <strong>Settings &rarr; Delete All Local Data</strong>, or by uninstalling
+      the application.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      SpendHalo is a general-audience personal finance utility and is not directed to children under 13.
+    </p>
+
+    <h2>6. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy or SpendHalo, please contact BaseNut at:
+      <br /><strong>Email:</strong> [YOUR_SUPPORT_EMAIL@example.com]
+    </p>
+  </div>
+</body>
+</html>
